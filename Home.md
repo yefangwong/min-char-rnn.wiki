@@ -20,7 +20,7 @@ If the model fails to differentiate these two "hidden states," it enters a Seman
 # 🚀 Technical Breakthroughs
 We have documented our journey from "Model Failure" to "4x Optimization" across two key research papers in this Wiki:
 
-1️⃣ [Disambiguation & Convergence Efficiency](https://github.com/yefangwong/min-char-rnn/wiki/RNN-%E8%AA%9E%E7%BE%A9%E6%AD%A7%E7%BE%A9%E8%88%87%E6%94%B6%E6%96%82%E6%95%88%E7%8E%87%E5%84%AA%E5%8C%96)
+1️⃣ [Disambiguation & Convergence Efficiency](https://github.com/yefangwong/min-char-rnn/wiki/Technical-Summary:-Disambiguation-&-Convergence-Optimization)
 * Optimization: Combined SEQ_LENGTH = 5 with Identity Matrix Initialization.
 * Impact: Reduced training time from 82,000 to 20,000 iterations (a 400% speedup).
 * Key Finding: Why theoretical data sufficiency is not enough, and how "Gradient Accessibility" determines learning speed.
